@@ -1,0 +1,165 @@
+/* Design tokens — extracted 1:1 from the Figma file "Oodstudio — Linear Style Homepage (1440 Complete)" */
+:root {
+  color-scheme: dark;
+
+  /* Surfaces */
+  --bg: #08090a;
+  --panel: #0d0e10;
+  --card: #0f1011;
+  --surface: #101113;
+  --surface-2: #14161a;
+  --surface-3: #16181d;
+  --sidebar: #0c0d0f;
+  --chip: #1c2030;
+  --pill: #14151a;
+
+  /* Lines */
+  --border: #1a1c20;
+  --border-soft: #1c1d20;
+
+  /* Text */
+  --fg: #f7f8f8;
+  --fg-muted: #d0d6e0;
+  --fg-subtle: #8a8f98;
+  --fg-faint: #62666d;
+  --fg-logo: #4b4f57;
+
+  /* Accent */
+  --accent: #5e6ad2;
+  --accent-soft: #8b93f8;
+
+  /* Decorative bars used inside product mocks */
+  --bar-strong: #43464e;
+  --bar-mid: #3a3d45;
+  --bar-soft: #2b2e35;
+  --bar-faint: #23252a;
+
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial,
+    sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.2;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+ul,
+ol {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+svg {
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-soft);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Shared section heading pattern (04 / 07 / 08) */
+.section-title {
+  font-size: clamp(28px, 2.78vw, 40px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+
+.section-sub {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--fg-subtle);
+}
+
+/* Shared button pattern (02 / 10) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 10px;
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.btn--primary {
+  min-width: 152px;
+  background: var(--accent);
+  color: #ffffff;
+}
+
+.btn--primary:hover {
+  background: #6b76dc;
+}
+
+.btn--secondary {
+  min-width: 136px;
+  background: var(--surface);
+  color: var(--fg-muted);
+}
+
+.btn--secondary:hover {
+  background: #16181c;
+  color: var(--fg);
+}
+
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  overflow-x: clip;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
+}

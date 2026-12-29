@@ -1,0 +1,172 @@
+/* 04 / Shared Foundation — 1440 × 780 */
+.foundation {
+  padding: 56px 0 52px;
+}
+
+.foundation__head {
+  text-align: center;
+}
+
+.foundation__cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+  margin-top: 39px;
+  padding: 0 64px;
+}
+
+.fcard {
+  display: flex;
+  flex-direction: column;
+  min-height: 248px;
+  padding: 36px 36px 35px;
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.fcard__icon {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--surface-3);
+}
+
+.fcard__glyph {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+}
+
+.fcard__title {
+  margin-top: 20px;
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.fcard__body {
+  margin-top: 12px;
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--fg-subtle);
+  white-space: pre-line;
+}
+
+.fcard__link {
+  align-self: flex-start;
+  margin-top: auto;
+  padding-top: 20px;
+  font-size: 14px;
+  color: var(--accent-soft);
+}
+
+.fcard__link:hover {
+  text-decoration: underline;
+}
+
+/* Shared data-model panel */
+.model {
+  margin: 32px 64px 0;
+  padding: 34px 40px 40px;
+  border-radius: 16px;
+  background: var(--panel);
+}
+
+.model__title {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--fg-muted);
+}
+
+.model__nodes {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 31px;
+}
+
+.mnode {
+  height: 148px;
+  padding: 22px;
+  border-radius: 12px;
+  background: var(--surface-2);
+}
+
+.mnode__glyph {
+  display: block;
+  width: 14px;
+  height: 14px;
+  border-radius: 4px;
+  background: var(--accent-soft);
+}
+
+.mnode__label {
+  display: block;
+  margin-top: 14px;
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--fg);
+}
+
+.mnode__bar {
+  display: block;
+  height: 8px;
+  max-width: 100%;
+  border-radius: 4px;
+}
+
+.mnode__bar--a {
+  margin-top: 28px;
+  background: var(--bar-soft);
+}
+
+.mnode__bar--b {
+  margin-top: 12px;
+  background: var(--bar-faint);
+}
+
+@media (max-width: 1100px) {
+  .foundation__cards {
+    padding: 0 40px;
+  }
+
+  .model {
+    margin: 32px 40px 0;
+  }
+
+  .model__nodes {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  .foundation {
+    padding: 48px 0 44px;
+  }
+
+  .foundation__cards {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+    padding: 0 24px;
+  }
+
+  .fcard {
+    min-height: 0;
+  }
+
+  .model {
+    margin: 24px 24px 0;
+    padding: 28px 24px 32px;
+  }
+}
+
+@media (max-width: 560px) {
+  .model__nodes {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+}

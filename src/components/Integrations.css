@@ -1,0 +1,70 @@
+/* 08 / Platform & Integrations — 1440 × 420 */
+.integrations {
+  padding: 64px 80px 75px;
+  text-align: center;
+}
+
+.integrations__grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 24px;
+  width: 1256px;
+  max-width: 100%;
+  margin: 47px auto 0;
+}
+
+.itile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 96px;
+  padding-top: 22px;
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.itile__glyph {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: var(--surface-3);
+}
+
+.itile__name {
+  margin-top: 8px;
+  font-size: 13px;
+  line-height: 1.2;
+  color: var(--fg-subtle);
+  white-space: nowrap;
+}
+
+.integrations__link {
+  display: inline-block;
+  margin-top: 40px;
+  font-size: 14px;
+  color: var(--accent-soft);
+}
+
+.integrations__link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 1180px) {
+  .integrations {
+    padding: 56px 40px 64px;
+  }
+
+  .integrations__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .integrations {
+    padding: 48px 24px 56px;
+  }
+
+  .integrations__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

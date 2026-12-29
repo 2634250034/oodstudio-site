@@ -1,0 +1,54 @@
+/* 10 / Final CTA Banner — 1440 × 380 */
+.cta {
+  padding: 48px 80px;
+}
+
+.cta__panel {
+  padding: 64px 32px 62px;
+  border-radius: 20px;
+  background: var(--panel);
+  text-align: center;
+}
+
+.cta__title {
+  font-size: clamp(28px, 2.78vw, 40px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+
+.cta__sub {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.2;
+  color: var(--fg-subtle);
+}
+
+.cta__actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 29px;
+}
+
+@media (max-width: 1024px) {
+  .cta {
+    padding: 40px;
+  }
+
+  .cta__panel {
+    padding: 48px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .cta {
+    padding: 32px 24px;
+  }
+
+  .cta__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

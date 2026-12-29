@@ -1,0 +1,88 @@
+/* 09 / Testimonials Row 2 & Stats — 1440 × 250 */
+.tstats {
+  display: flex;
+  align-items: center;
+  padding: 62px 64px 68px 80px;
+}
+
+.tstats__quote {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+}
+
+.tstats__text {
+  margin: 0;
+  font-size: clamp(18px, 1.39vw, 20px);
+  line-height: 1.2;
+  color: var(--fg-muted);
+}
+
+.tstats__by {
+  margin-top: 18px;
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--fg-faint);
+}
+
+.tstats__divider {
+  flex: none;
+  width: 1px;
+  height: 120px;
+  margin-right: 64px;
+  background: var(--border-soft);
+}
+
+.tstats__grid {
+  display: grid;
+  flex: none;
+  grid-template-columns: repeat(3, 200px);
+  margin: 0;
+}
+
+.stat__value {
+  font-size: clamp(28px, 2.5vw, 36px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+}
+
+.stat__label {
+  margin: 20px 0 0;
+  font-size: 14px;
+  line-height: 1.2;
+  color: var(--fg-subtle);
+}
+
+@media (max-width: 1180px) {
+  .tstats {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 36px;
+    padding: 56px 40px;
+  }
+
+  .tstats__divider {
+    display: none;
+  }
+
+  .tstats__grid {
+    width: 100%;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .tstats {
+    padding: 48px 24px;
+  }
+
+  .tstats__text br {
+    display: none;
+  }
+
+  .stat__label {
+    margin-top: 12px;
+  }
+}
